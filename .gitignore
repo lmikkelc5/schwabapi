@@ -9,3 +9,5 @@ wheels/
 # Virtual environments
 .venv
 .env
+schwab_tokens.json
+get_keys_2.py
